@@ -1,0 +1,510 @@
+/* =========================================================
+   CSS FLEXBOX & GRID — Portfolio Website (STARTER FILE)
+   ---------------------------------------------------------
+   All colors, fonts, spacing and cards are already styled.
+   Your job: complete every TODO to build the LAYOUT.
+   ========================================================= */
+
+
+/* ---------- 0. RESET & BASE STYLES (done for you) ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --dark: #1e1b4b;
+  --light: #f5f5ff;
+  --gray: #6b7280;
+  --white: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--dark);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 26px;
+  background: var(--primary);
+  color: var(--white);
+  border: 2px solid var(--primary);
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: var(--primary-dark);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--primary);
+}
+
+.btn-outline:hover {
+  color: var(--white);
+}
+
+.btn-small {
+  padding: 8px 18px;
+}
+
+.section {
+  padding: 80px 8%;
+}
+
+.section-alt {
+  background: var(--light);
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+
+/* =========================================================
+   PART 1 — NAVBAR
+   ========================================================= */
+.navbar {
+  padding: 18px 8%;
+  background: var(--white);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  /* TODO 1: Put the logo, the links and the "Hire Me" button in one row. */
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+
+  /* TODO 2: Push the logo to the far left and the button to the far right. */
+
+  
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.logo span {
+  color: var(--primary);
+}
+
+.nav-links {
+  /* TODO 4: Show the four links side by side in a row. */
+display: flex;
+  /* TODO 5: Add 30px of space between the links (without using margin). */
+  gap: 30px;
+}
+
+.nav-links a {
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+
+/* =========================================================
+   PART 2 — HERO
+   ========================================================= */
+.hero {
+  min-height: 85vh;
+  text-align: center;
+  padding: 40px 8%;
+  background: linear-gradient(135deg, #eef2ff, #fdf4ff);
+
+  /* TODO 6: Stack the avatar, heading, paragraph and buttons from top to bottom. */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+gap: 18px;
+  
+}
+
+.avatar {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--white);
+  font-size: 3.5rem;
+  font-weight: 700;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+}
+
+.hero p {
+  color: var(--gray);
+  font-size: 1.2rem;
+}
+
+.hero-buttons {
+  /* TODO 11: Place the two buttons side by side with 15px space between them. */
+display: flex;
+gap: 15px;
+justify-content: center;
+flex-wrap: wrap;
+}
+
+
+/* =========================================================
+   PART 3 — ABOUT
+   ========================================================= */
+.about {
+  /* TODO 13: Put the image box and the text side by side, vertically centered. */
+display: flex;
+align-items: center;
+  /* TODO 14: Add 40px space between them, and let them wrap to a new line
+              when the screen is too narrow. */
+              gap: 40px;
+              flex-wrap: wrap;
+}
+
+.about-image {
+  min-width: 220px;
+  height: 260px;
+  background: var(--light);
+  border-radius: 16px;
+  font-size: 6rem;
+
+  /* TODO 15: Let the image box grow to fill 1 share of the free space. */
+flex: 1;
+  /* TODO 16: Center the emoji inside the box. */
+  display:flex;
+  align-items: center;
+justify-content: center;
+}
+
+.about-text {
+  min-width: 280px;
+  flex: 2;
+}
+
+.about-text p {
+  margin-bottom: 15px;
+  color: var(--gray);
+}
+
+
+/* =========================================================
+   PART 4 — SKILLS
+   ========================================================= */
+.skills-grid {
+  /* TODO 18: Turn this box into a grid. */
+  display: grid;
+display: grid;
+  /* TODO 19: Make 3 equal-width columns. */
+  grid-template-columns:repeat(3,1fr);
+
+  /* TODO 20: Add 25px space between the rows and the columns. */
+
+  gap: 25px;
+}
+
+.skill-card {
+  background: var(--white);
+  padding: 30px 20px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 2.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+}
+
+.skill-card h3 {
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+
+/* =========================================================
+   PART 5 — PROJECTS
+   ========================================================= */
+.projects-grid {
+  /* TODO 21: Turn this box into a grid with 25px space between cards. */
+display: grid;
+gap: 25px;
+  /* TODO 22: Fit as many columns as possible. Each column must be at least
+              250px wide, and the columns must stretch to fill the row.
+              This must stay responsive WITHOUT a media query. */
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+}
+
+.project-card {
+  background: var(--white);
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  transition: box-shadow 0.3s;
+}
+
+.project-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.project-thumb {
+  height: 120px;
+  background: var(--light);
+  border-radius: 8px;
+  font-size: 3rem;
+  margin-bottom: 15px;
+
+  /* TODO 23: Center the emoji inside the thumbnail. */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.project-card p {
+  color: var(--gray);
+  font-size: 0.95rem;
+}
+
+.featured {
+  background: var(--primary);
+  color: var(--white);
+
+  /* TODO 24: Make the featured card 2 columns wide. */
+grid-column: span 2;
+grid-row: span 2;
+display: flex;
+  /* TODO 25: Make the featured card 2 rows tall. */
+  flex-direction: column;
+  justify-content: center;
+
+  /* justify-content: center; */
+  /* TODO 26: Stack its content top to bottom and center it vertically. */
+
+}
+
+.featured p {
+  color: #e0e7ff;
+}
+
+.featured .project-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  display: flex;
+
+
+  /* TODO 27: Let the thumbnail grow to fill the empty space in the card. */
+flex: 1;
+}
+
+
+/* =========================================================
+   PART 6 — LAYOUT DEMO
+   ========================================================= */
+.layout-demo {
+  /* TODO 28: Turn this box into a grid with 12px space between areas. */
+  display: flex
+  gap: 12px;
+  justify co
+
+  /* TODO 29: Make 3 columns: 200px, flexible, 150px. */
+
+  /* TODO 30: Make 3 rows: 70px, 220px, 60px. */
+
+  /* TODO 31: Name the layout so it looks like this:
+              Row 1: header  header  header
+              Row 2: sidebar main    ad
+              Row 3: footer  footer  footer        */
+}
+
+.layout-demo > div {
+  border-radius: 10px;
+  color: var(--white);
+  font-weight: 600;
+
+  /* TODO 32: Center the text inside each box. */
+}
+
+/* TODO 33: Place each box into its named area. */
+.area-header  { background: #4f46e5; }
+.area-sidebar { background: #7c3aed; }
+.area-main    { background: #2563eb; }
+.area-ad      { background: #db2777; }
+.area-footer  { background: #1e1b4b; }
+
+
+/* =========================================================
+   PART 7 — CONTACT FORM
+   ========================================================= */
+.contact-form {
+  max-width: 650px;
+  margin: 0 auto;
+
+  /* TODO 34: Stack the row of inputs, the textarea and the button
+              from top to bottom with 15px space between them. */
+}
+
+.form-row {
+  /* TODO 35: Put the name and email inputs side by side with 15px space,
+              and let them wrap on small screens. */
+}
+
+.form-row input {
+  min-width: 200px;
+
+  /* TODO 36: Make both inputs share the row equally. */
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.contact-form button {
+  /* TODO 37: Stop the button from stretching. Keep it on the left side. */
+}
+
+
+/* =========================================================
+   PART 8 — FOOTER
+   ========================================================= */
+.footer {
+  padding: 30px 8%;
+  background: var(--dark);
+  color: #c7d2fe;
+
+  /* TODO 38: Put the copyright, the social links and "Back to top" in one row, spread out from left to right and vertically centered. */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  /* TODO 39: Add 15px space between them and let them wrap on small screens. */
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.social-links {
+  /* TODO 40: Show the social links side by side with 20px space between them. */
+  display: flex;
+  gap: 20px;
+}
+
+.social-links a:hover,
+.back-to-top:hover {
+  color: var(--white);
+}
+
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+@media (max-width: 900px) {
+  /* TODO 41: Change the skills grid to 2 columns. */
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  /* TODO 42: Stack the navbar items top to bottom with 12px space. */
+  .navbar {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  /* TODO 43: Center the nav links, use 18px space, and let them wrap. */
+  .nav-links {
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  /* TODO 44: Stop the featured project card from spanning extra columns and rows. */
+  .project-card.featured {
+    grid-column: span 1;
+    grid-row: span 1;
+  }
+
+  /* TODO 45: Redraw the layout demo as ONE column in this order: header, main, sidebar, ad, footer. Let the rows size automatically. */
+  .layout-demo {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "header"
+      "main"
+      "sidebar"
+      "ad"
+      "footer";
+  }
+
+  .layout-demo > div {
+    min-height: 60px;
+  }
+
+  /* TODO 46: Stack the footer items top to bottom and center the text. */
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* TODO 47: Without changing the HTML, show the footer items in this order: 1. Social links 2. Back to top 3. Copyright */
+  .footer .social-links {
+    order: 1;
+  }
+
+  .footer .back-to-top {
+    order: 2;
+  }
+
+  .footer .copyright {
+    order: 3;
+  }
+}
+
+@media (max-width: 500px) {
+  /* TODO 48: Change the skills grid to 1 column. */
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}

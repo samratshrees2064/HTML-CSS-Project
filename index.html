@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | Flexbox & Grid Demo</title>
+  <link rel="stylesheet" href="style-starter.css">
+</head>
+<body>
+
+  <!-- =====================================================
+       PART 1 — NAVBAR  (FLEXBOX)
+       Concepts: display:flex, justify-content, align-items, gap
+       ===================================================== -->
+  <header class="navbar">
+    <a href="#" class="logo">samrat<span>.crs</span></a>
+
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="btn btn-small">Hire Me</a>
+  </header>
+
+
+  <!-- =====================================================
+       PART 2 — HERO  (FLEXBOX: perfect centering)
+       Concepts: flex-direction: column, center on both axes
+       ===================================================== -->
+  <section class="hero">
+    <div class="avatar">S</div>
+    <h1>Hi, I'm Samrat shrees</h1>
+    <p>A beginner web developer learning HTML, CSS &amp; JavaScript.</p>
+    <div class="hero-buttons">
+        
+      <a href="#projects" class="btn">View Projects</a>
+      <a href="#contact" class="btn btn-outline">Contact Me</a>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       PART 3 — ABOUT  (FLEXBOX: flex-grow / flex-basis / wrap)
+       Concepts: flex: 1, flex: 2, flex-wrap
+       ===================================================== -->
+  <section id="about" class="section">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about">
+      <div class="about-image">👨‍💻</div>
+      <div class="about-text">
+        <p>
+          I am a student who loves building websites. I enjoy turning ideas
+          into clean and simple web pages. Right now I'm learning how to
+          create layouts using <strong>Flexbox</strong> and <strong>Grid</strong>.
+        </p>
+        <p>
+          When I'm not coding, I like playing football and exploring
+          new places around Kathmandu.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       PART 4 — SKILLS  (GRID: repeat, fr, gap)
+       Concepts: display:grid, grid-template-columns, fr unit, gap
+       ===================================================== -->
+  <section id="skills" class="section section-alt">
+    <h2 class="section-title">My Skills</h2>
+
+    <div class="skills-grid">
+      <div class="skill-card">🧱<h3>HTML</h3></div>
+      <div class="skill-card">🎨<h3>CSS</h3></div>
+      <div class="skill-card">⚡<h3>JavaScript</h3></div>
+      <div class="skill-card">📱<h3>Responsive</h3></div>
+      <div class="skill-card">🐙<h3>Git</h3></div>
+      <div class="skill-card">🖌️<h3>Figma</h3></div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       PART 5 — PROJECTS  (GRID: auto-fit + minmax, span)
+       Concepts: responsive grid with NO media query,
+                 grid-column: span 2, grid-row: span 2
+       ===================================================== -->
+  <section id="projects" class="section">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects-grid">
+      <article class="project-card featured">
+        <div class="project-thumb">🌐</div>
+        <h3>Personal Blog</h3>
+        <p>A blog layout built using CSS Grid. (I span 2 columns &amp; 2 rows!)</p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-thumb">🧮</div>
+        <h3>Calculator</h3>
+        <p>Simple calculator using a 4×5 grid of buttons.</p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-thumb">☁️</div>
+        <h3>Weather App</h3>
+        <p>Shows the weather of any city.</p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-thumb">📝</div>
+        <h3>To-Do List</h3>
+        <p>Add and remove daily tasks.</p>
+      </article>
+
+      <article class="project-card">
+        <div class="project-thumb">🍔</div>
+        <h3>Restaurant Menu</h3>
+        <p>A menu page with food cards.</p>
+      </article>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       PART 6 — GALLERY  (GRID: grid-template-areas)
+       Concepts: naming areas and placing items by name
+       ===================================================== -->
+  <section class="section section-alt">
+    <h2 class="section-title">Page Layout with Grid Areas</h2>
+
+    <div class="layout-demo">
+      <div class="area-header">Header</div>
+      <div class="area-sidebar">Sidebar</div>
+      <div class="area-main">Main Content</div>
+      <div class="area-ad">Ad</div>
+      <div class="area-footer">Footer</div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       PART 7 — CONTACT  (FLEXBOX: form layout + flex-wrap)
+       ===================================================== -->
+  <section id="contact" class="section">
+    <h2 class="section-title">Contact Me</h2>
+
+    <form class="contact-form">
+      <div class="form-row">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+      </div>
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+
+  <!-- =====================================================
+       PART 8 — FOOTER  (FLEXBOX: space-between + wrap + order)
+       ===================================================== -->
+  <footer class="footer">
+    <p class="copyright">&copy; 2026 samrat shrees. All rights reserved.</p>
+
+    <ul class="social-links">
+      <li><a href="#">GitHub</a></li>
+      <li><a href="#">LinkedIn</a></li>
+      <li><a href="#">Instagram</a></li>
+    </ul>
+    
+    
+    <a href="#" class="back-to-top">↑ Back to top</a>
+
+  </footer>
+
+</body>
+</html>
